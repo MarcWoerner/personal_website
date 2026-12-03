@@ -1,6 +1,6 @@
 ---
 title: 'Alcohol and the Social Game'
-description: 'Thoughts on alcohol and social interactions — how it can act as a crutch for overcoming social anxiety but ultimately limits deeper connections'
+description: 'Thoughts on alcohol and social interactions — how it can act as a crutch for overcoming social anxiety but ultimately limits deeper connections.'
 pubDate: 'Mar 7 2024'
 tags: []
 type: "article"
