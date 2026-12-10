@@ -1,6 +1,6 @@
 ---
 title: 'How to Auto-Color-Code Google Calendar Events'
-description: 'I kept ignoring the color coding of my Google Calendar and it is confusing and I also wanted to build something with a lightweight Qwen model.'
+description: 'I kept overlooking Google Calendar’s color coding, which made things confusing, and I also wanted to run a lightweight Qwen model on a RaspberryPi.'
 pubDate: '2026-12-03'
 tags: ["Google Cloud", "LLM", "Python", "Linux", "SSH"]
 type: 'project'
