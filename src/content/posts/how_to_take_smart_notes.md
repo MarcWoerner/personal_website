@@ -1,5 +1,5 @@
 ---
-title: 'How to Take Smart Notes'
+title: 'How to Take Smart Notes - a Book Summary'
 description: 'A practical guide to using the Zettelkasten method to improve thinking, writing, and learning by building a network of connected notes that turn reading into a creative and productive process.'
 pubDate: '2025-06-11'
 tags: ['slip-box', 'note-taking', 'writing', 'productivity']
