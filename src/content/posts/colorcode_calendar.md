@@ -6,7 +6,7 @@ tags: ["Google Cloud", "LLM", "Python", "Linux", "SSH"]
 type: 'project'
 ---
 
-![Google Calendar events being color-coded automatically](calendar-ai.gif)
+![Google Calendar events being color-coded automatically](/calendar-ai.gif)
 
 ## The Problem
 My Google Calendar looks like a rainbow, with all kinds of colors and absolutely no structure. I always try to color-code different categories of events consistently, but to be honest, it never really worked out.
