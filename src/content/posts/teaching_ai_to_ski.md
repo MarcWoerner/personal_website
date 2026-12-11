@@ -10,7 +10,7 @@ type: 'project'
 
 Specific body positions within the movement cycle play a crucial role in cross-country skiing technique analysis. The approach presented in this work automatically identifies these key positions, providing an efficient alternative to the manual methods used until now.
 
-<div class="w-[188px]">
+<div class="w-[188px] mx-auto">
 
 ![My image](../../assets/b_thesis/PoseMan.png)
 
