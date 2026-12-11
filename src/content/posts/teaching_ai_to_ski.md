@@ -1,6 +1,6 @@
 ---
 title: 'Teaching AI to Ski'
-description: 'An extended, illustrated version of the original project abstract, providing more insights into the approach, methodology, and results.'
+description: 'An extended, illustrated version of the bachelor thesis abstract, providing more insights into the approach, methodology, and results.'
 pubDate: '2025-08-03'
 tags: ["Python", "YOLOv11", "Computer Vision", "Machine Learning", "Pose Estimation", "Sports Analytics"]
 type: 'project'
