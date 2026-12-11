@@ -10,7 +10,11 @@ type: 'project'
 
 Specific body positions within the movement cycle play a crucial role in cross-country skiing technique analysis. The approach presented in this work automatically identifies these key positions, providing an efficient alternative to the manual methods used until now.
 
+<div class="w-[188px]">
+
 ![My image](../../assets/b_thesis/PoseMan.png)
+
+</div>
 
 To achieve this, a YOLOv11x-pose-based detection model extracts the athletes' keypoints from video footage. These keypoints are then used as input for frame-level classification models (RFC, SVC, GBC, MLP, and LSTM). Both sequence-based and single-frame approaches were developed where the available data allowed, and their performance was systematically compared.
 
