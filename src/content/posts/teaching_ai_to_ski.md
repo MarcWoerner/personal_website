@@ -18,7 +18,7 @@ Specific body positions within the movement cycle play a crucial role in cross-c
 
 To achieve this, a YOLOv11x-pose-based detection model extracts the athletes' keypoints from video footage. These keypoints are then used as input for frame-level classification models (RFC, SVC, GBC, MLP, and LSTM). Both sequence-based and single-frame approaches were developed where the available data allowed, and their performance was systematically compared.
 
-The models successfully learned to recognize and classify the characteristic patterns associated with the defined key positions in the movement cycle. Across the five target poses and the additional "None" class, which covers all remaining frames, the models achieved an average classification accuracy of 75%. The main challenge was the limited dataset, which constrained both model development and their ability to generalize to unseen data.
+The models successfully learned to recognize and classify the characteristic patterns associated with the defined key positions in the movement cycle. Across the five target poses and the additional "None" class, which covers all remaining frames, the models achieved an average classification accuracy of 70%. The main challenge was the limited dataset, which constrained both model development and their ability to generalize to unseen data.
 
 ![My image](../../assets/b_thesis/model_performance.png)
 
